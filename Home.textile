@@ -6,7 +6,7 @@ h2. Example Usage
 
 <pre><code class="ruby">
 options="initialReconnectDelay=5000&randomize=false&useExponentialBackOff=false"
-client = Stomp::Client.new("failover://(stomp://:@localhost:61613,stomp://:@remotehost:61613)?#{options}")</code></pre>
+client = Stomp::Client.new("failover:(stomp://localhost:61613,stomp://remotehost:61613)?#{options}")</code></pre>
 
 h2. Stomp Failover Notes
 
