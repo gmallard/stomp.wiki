@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+        "js's stomp wiki":/js/stomp
+        for more information.
