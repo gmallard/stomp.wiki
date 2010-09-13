@@ -1,3 +1,14 @@
 This is a forked repository. Have a look at
         "js's stomp wiki":/js/stomp
         for more information.
+
+h2. Example Usage
+
+<pre><code class="ruby">
+options="initialReconnectDelay=5000&randomize=false&useExponentialBackOff=false"
+client = Stomp::Client.new("failover://(stomp://:@localhost:61613,stomp://:@remotehost:61613)?#{options}")</code></pre>
+
+h2. Stomp Failover Notes
+
+    * Only 2 hosts supported yet. Needs to extend the regex.
+    * There is no automated tests yet. Shame on me.
