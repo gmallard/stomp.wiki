@@ -8,6 +8,7 @@ h2. Example Usage
 options="initialReconnectDelay=5000&randomize=false&useExponentialBackOff=false"
 client = Stomp::Client.new("failover:(stomp://localhost:61613,stomp://remotehost:61613)?#{options}")</code></pre>
 
-h2. Stomp Failover Notes
+h2. Notes
 
-    * Only 2 hosts supported yet. Needs to extend the regex.
+    * Failover supported for n hosts
+    * SSL Support
