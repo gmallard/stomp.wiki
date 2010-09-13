@@ -11,4 +11,3 @@ client = Stomp::Client.new("failover://(stomp://:@localhost:61613,stomp://:@remo
 h2. Stomp Failover Notes
 
     * Only 2 hosts supported yet. Needs to extend the regex.
-    * There is no automated tests yet. Shame on me.
