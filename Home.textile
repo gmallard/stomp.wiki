@@ -2,6 +2,10 @@ This is a forked repository. Have a look at
         "js's stomp wiki":/js/stomp
         for more information.
 
+h2. References
+
+    * "Stomp Specifications":http://stomp.github.com/
+
 h2. Example Usage
 
 <pre><code class="ruby">
@@ -12,3 +16,7 @@ h2. Notes
 
     * Failover supported for n hosts
     * SSL Support
+
+h2. In Progress
+
+    * Stomp 1.1 support, help is welcomed
