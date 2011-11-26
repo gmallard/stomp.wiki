@@ -1,17 +1,17 @@
-h2. Current Status
-
 The current status of STOMP 1.1 support is summarized here.
 
-    * CONNECT logic: complete
-    * DISCONNECT logic: complete
-    * Heartbeat logic: complete
+    * CONNECT logic: complete.  Client required headers are enforced and validated.
+    * DISCONNECT logic: complete.  Heartbeat threads shutdown if necessary.
+    * Heartbeat logic: complete.  With tests.  We will see how this behaves in the real world.
 
-h2. TODO List
+TODO List
+=========
 
-    * add UTF-8 validation for required Ruby versions
-    * add header encoding/decoding for 1.1+ protocols
-    * add NACK verb
-    * Transactions: BEGIN, COMMIT, ABORT - nothing to be done except above comments re: encoding/decoding.
-    * SUBSCRIBE: require id.  Review all other logic.
-    * UNSUBSCRIBE: require id. Review all other logic.
-
+    * add appropriate UTF-8 validation of headers.
+    * add header encoding/decoding for 1.1+ protocols per the STOMP 1.1 specification
+     (Note: CONNECT and CONNECTED frames are excluded, 
+     [Reference] http://stomp.github.com/stomp-specification-1.1.html#Value_Encoding).
+    * add NACK verb, version check same.
+    * Transactions: BEGIN, COMMIT, ABORT - nothing to be done except above comments re: header encoding/decoding.
+    * SUBSCRIBE: require id.  Review all other SUBSCRIBE logic.  This will be the challenge, along with UNSUBSCRIBE.
+    * UNSUBSCRIBE: require id. Review all other UNSUBSCRIBE logic.
