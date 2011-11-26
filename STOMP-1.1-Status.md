@@ -1,4 +1,4 @@
-.h2 Current Status
+h2. Current Status
 
 The current status of STOMP 1.1 support is summarized here.
 
@@ -6,7 +6,7 @@ The current status of STOMP 1.1 support is summarized here.
     * DISCONNECT logic: complete
     * Heartbeat logic: complete
 
-.h2 TODO List
+h2. TODO List
 
     * add UTF-8 validation for required Ruby versions
     * add header encoding/decoding for 1.1+ protocols
