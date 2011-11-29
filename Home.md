@@ -19,4 +19,4 @@ h2. Notes
 
 h2. In Progress
 
-    * Stomp 1.1 support, help is welcomed
+Stomp 1.1 support, help is welcomed. See [Stomp 1.1 Status](wiki/STOMP-1.1-Status)
