@@ -22,7 +22,7 @@ Notes
     * Failover supported for n hosts
     * SSL Support
 
-In Progress
-===========
+Completed
+=========
 
-Stomp 1.1 support. Help is welcomed. See [Stomp 1.1 Status](wiki/STOMP-1.1-Status).
+Stomp 1.1 support. See [Stomp 1.1 Status](wiki/STOMP-1.1-Status).
