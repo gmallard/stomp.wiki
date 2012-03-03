@@ -26,6 +26,6 @@ The goals of these enhancements are:
 
 Review the following pages to fully understand the scope of the enhancements to this gem.
 
-* [SSL Use Cases](wiki/ssl-usecases)
-* [1.1.# and 1.2.0 SSL Functionality](wiki/current-ssl)
-* [1.2.1+ SSL Functionality](wiki/enhanced-ssl)
+* [SSL Use Cases](ssl/ssl-usecases)
+* [1.1.# and 1.2.0 SSL Functionality](ssl/current-ssl)
+* [1.2.1+ SSL Functionality](ssl/enhanced-ssl)
