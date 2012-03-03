@@ -1,4 +1,4 @@
 # SSL Enhancements Overview
 
-This section describes the SSL enhancements to the stomp gem that are in progress or have already been completed.
+This section indexes an overview to the SSL enhancements to be implemented in the 1.2.# stomp gem.  These enhancements are progress or have already been completed on the current master branch.
 
