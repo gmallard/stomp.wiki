@@ -27,3 +27,5 @@ The goals of these enhancements are:
 Review the following pages to fully understand the scope of the enhancements to this gem.
 
 * [SSL Use Cases](ssl-usecases)
+* [1.1.# and 1.2.0 SSL Capability](ssl-120c)
+* [1.2.1+ SSL Capability](ssl-121p)
