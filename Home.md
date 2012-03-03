@@ -19,10 +19,15 @@ Read the code in tests and examples for further information.
 Notes
 =====
 
-    * Failover supported for n hosts
-    * SSL Support
+* Failover supported for n hosts
+* SSL Support
 
 Completed
 =========
 
 Stomp 1.1 support. See [Stomp 1.1 Status](wiki/STOMP-1.1-Status).
+
+In Progress
+===========
+
+Enhanced and complete SSL support.  See [Enhanced SSL](wiki/extended-ssl-overview).
