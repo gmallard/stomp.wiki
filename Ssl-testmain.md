@@ -49,3 +49,5 @@ Then proceed with the example as follows:
 * [Convert Certificate Formats](test-convfmt)
 * [Create Server Keystore](test-cresks)
 * [Create Server Truststore](test-crests)
+* [Configure AMQ](test-confamq)
+* [Test Client Code](test-testcli)
