@@ -11,4 +11,4 @@ keytool -importkeystore -srckeystore server.pks -srcstoretype PKCS12 \
     -destalias aserver -alias 1
 ```
 
-This creates the server's keystore (file amqt3.ks).  The file name is arbitrary, but will be coded in Active MQ's main configuration file.
+This creates the server's keystore (file amqt3.ks).  The file name is arbitrary.
