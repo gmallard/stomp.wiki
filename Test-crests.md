@@ -11,4 +11,4 @@ keytool -importkeystore -srckeystore client.pks -srcstoretype PKCS12 \
     -destalias aclient -alias 1
 ```
 
-This creates the server's truststore (file amqt3.ts).  The file name is arbitrary, but will be coded in Active MQ's main configuration file.
+This creates the server's truststore (file amqt3.ts).  The file name is arbitrary.
