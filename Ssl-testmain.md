@@ -48,4 +48,4 @@ Then proceed with the example as follows:
 * [Create Client Data](test-creclient)
 * [Convert Certificate Formats](test-convfmt)
 * [Create Server Keystore](test-cresks)
-* [Create Server Truststore](test-cresks)
+* [Create Server Truststore](test-crests)
