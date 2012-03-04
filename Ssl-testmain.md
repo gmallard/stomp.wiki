@@ -46,5 +46,6 @@ Then proceed with the example as follows:
 * [Create Test CA](test-creca)
 * [Create Server Data](test-creserver)
 * [Create Client Data](test-creclient)
+* [Convert Certificate Formats](test-convfmt)
 * [Create Server Keystore](test-cresks)
 * [Create Server Truststore](test-cresks)
