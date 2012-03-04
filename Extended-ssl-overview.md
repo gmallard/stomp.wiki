@@ -10,6 +10,7 @@ We _assume_ here that the reader has sufficient knowledge of concepts like:
 * certificates
 * Certificate Authorities (CAs)
 * SSL handshake
+* Certificate Signing Requests (CSRs)
 
 If that is not the case, a suggested starting point is: [Wikipedia TLS Article](http://en.wikipedia.org/wiki/Transport_Layer_Security).
 
