@@ -37,6 +37,6 @@ When this style of SSL connection is requested, the following occurs:
 
 <b>This behavior will _not_ change as a result of the enhancements being added.</b>
 
-### Use Case Note
+## Use Case Note
 
 Note that this methodology implements <b>Use Case 1</b>, as described in: [SSL Use Cases](ssl-usecases).
