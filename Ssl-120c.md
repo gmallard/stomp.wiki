@@ -35,9 +35,8 @@ When this style of SSL connection is requested, the following occurs:
 * The SSL verify mode in the context is set to VERIFY_NONE.
 * An SSLSocket is created using the context.  The SSL handshake occurs during this process.
 
-This behavior will _not_ change as a result of the enhancements being added.
+<b>This behavior will _not_ change as a result of the enhancements being added.</b>
 
 ### Use Case Note
 
-Note that this methodology implements Use Case 1, as described in: [SSL Use Cases](zzz).
-
+Note that this methodology implements <b>Use Case 1</b>, as described in: [SSL Use Cases](ssl-usecases).
