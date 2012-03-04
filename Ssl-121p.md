@@ -54,5 +54,4 @@ To use this functionality, a number of environmental requirements exist.  A (pos
     }
     c = Stomp::Connection.new(hash)
 
-
-
+You are encouraged to review the code in _connection.rb_ in order to understand fully how the gem uses these parameters.
