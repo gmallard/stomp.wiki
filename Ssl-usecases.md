@@ -15,9 +15,7 @@ The client in turn, may be configured to:
 * ignore the server's certificate
 * validate the server's certificate
 
-The server _may_ be configured to *require* a client certificate in return.  This requirement is generally indicated in server configuration (or perhaps in server code).
-
-If the server is configured to _require_ a client certificate, the client <b>must</b> provide a valid client certificate during the handshake.
+As noted, the server _may_ be configured to *require* a client certificate in return.  This requirement is generally indicated in server configuration (or perhaps in server code). When the server is configured to _require_ a client certificate, the client <b>must</b> provide a valid client certificate during the handshake.
 
 ## Use Cases
 
