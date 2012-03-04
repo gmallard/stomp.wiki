@@ -30,3 +30,9 @@ Review the following pages to fully understand the scope of the enhancements to 
 * [SSL Use Cases](ssl-usecases)
 * [1.1.# and 1.2.0 SSL Capability](ssl-120c)
 * [1.2.1+ SSL Capability](ssl-121p)
+
+## Creating Keys and Certificates for Testing
+
+Review the following page for an example of setting up a test environment:
+
+* [SSL Test Environment](ssl-testmain)
