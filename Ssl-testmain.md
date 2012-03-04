@@ -36,7 +36,12 @@ Note that Java application 'stores' are usually in a format known as JKS (Java K
 
 ## Example Steps
 
-Follow the example at these pages:
+It is suggested that you create a work directory, where the steps documents will be executed.  For example:
+
+    mkdir sslwork
+    cd sslwork
+
+Then proceed with the example as follows:
 
 * [Create Test CA](test-creca)
 * [Create Server Data](test-creserver)
