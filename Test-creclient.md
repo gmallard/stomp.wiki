@@ -1,4 +1,4 @@
-# Create the Client's Key and Certificate
+# Create the Client Key and Certificate
 
 ## Create the Client's Private Key
 
