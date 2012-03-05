@@ -28,7 +28,7 @@ At the end of this process, you will have created:
 * A _truststore_ for use by the server
 * A _keystore_ for use by the server
 
-The server's _keystore_ will contain a single entry:  the Test CA's certificate.
+The server's _keystore_ will contain a single entry:  the server's signed certificate.
 
 The server's _truststore_ will contain a single entry:  the client's signed certificate.
 
