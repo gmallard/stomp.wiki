@@ -51,3 +51,22 @@ Then proceed with the example as follows:
 * [Create Server Truststore](test-crests)
 * [Configure AMQ](test-confamq)
 * [Test Client Code](test-testcli)
+
+## Variations on the Theme
+
+The previous scenario is reasonable for basic testing.
+
+It is likely that production environments will have significantly different requirements.
+
+Consider the case where:
+
+* The server CA and the client CA are _different_
+* Many clients certified by the same CA connect to the server
+
+In this case, the previous scenario can be changed slightly to good effect:
+
+- Convert the client CA's certificate to PKCS12 format (not the client's certificate)
+- Import _only_ the client CA's certificate into the server _truststore_
+
+This allows many clients to connect, with only a single entry in the server's _truststore_.
+
