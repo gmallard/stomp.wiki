@@ -51,7 +51,7 @@ Enter the command:
 
     openssl ca -in server.csr -cert TestCA.crt -keyfile TestCA.key -out server.crt
 
-Information about the CSR will be prevented, and you will be prompted whether to sign the certificate or not.  You will be prompted a second time to commit the request.   An example follows:
+Information about the CSR will be presented, and you will be prompted whether to sign the certificate or not.  You will be prompted a second time to commit the request.   An example follows:
 
 ```
 Using configuration from /usr/lib/ssl/openssl.cnf
