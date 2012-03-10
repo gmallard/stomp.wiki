@@ -55,3 +55,31 @@ To use this functionality, a number of environmental requirements exist.  A (pos
     c = Stomp::Connection.new(hash)
 
 You are encouraged to review the code in _connection.rb_ in order to understand fully how the gem uses these parameters.
+
+## Notes on Ciphers
+
+When using :ssl => Stomp::SSLParams.new(...), the gem by default will use the ciphers list specified in Stomp::DEFAULT_CIPHERS.  Testing experience shows that this works well across a variety of Ruby releases.
+
+If a different ciphers list is required, there are two choices:
+
+1. A custom ciphers list supplied by the client.
+2. The Ruby verions's default ciphers list
+
+## Custom Ciphers List
+
+Create a lost of ciphers in the format required by OpenSSL.  See the OpenSSL documentation for the required format.  See Stomp::DEFAULT_CIPHERS for an example.  Then code:
+
+```ruby
+ssl_params = Stomp::SSLParams.new(:ciphers => custom_list, ...)
+```
+
+## Ruby's Default Ciphers List
+
+Create an SSLParams instance using:
+
+```ruby
+ssl_params = Stomp::SSLParams.new(:use_ruby_ciphers => true, ...)
+```
+
+In this case, any ciphers specified using :ciphers => are ignored.
+ 
