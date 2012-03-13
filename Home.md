@@ -25,9 +25,5 @@ Notes
 Completed
 =========
 
-Stomp 1.1 support. See [Stomp 1.1 Status](wiki/STOMP-1.1-Status).
-
-In Progress
-===========
-
-Enhanced and complete SSL support.  See [Enhanced SSL](wiki/extended-ssl-overview).
+* Stomp 1.1 support. See [Stomp 1.1 Status](wiki/STOMP-1.1-Status).
+* Enhanced and complete SSL support.  See [Enhanced SSL](wiki/extended-ssl-overview).
