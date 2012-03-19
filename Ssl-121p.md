@@ -42,7 +42,7 @@ To use this functionality, a number of environmental requirements exist.  A (pos
     servers_CA_cert = "/some/location/TestCA.crt"
     ssl_params = Stomp::SSLParams.new(:cert_file => client_cert_file,
         :key_file => client_key_file,
-        :ts_file => servers_CA_cert)
+        :ts_files => servers_CA_cert)
 
 ## Connecting
 
