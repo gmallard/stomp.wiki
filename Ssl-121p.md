@@ -17,23 +17,28 @@ To use this functionality, a number of environmental requirements exist.  A (pos
 
 * The STOMP server must be configured properly for the functionality being used by the client
 * Signed certificates are required (you may sign certificates with your own CA, but they must be signed)
-* For Use Cases 3 and 4, you must have available the certificate of the CA that signed your server's certification
-* For Use Cases 2 and 4, you must have your client's certificate _and_ private key
+* For use case 1 you do not need much
+* For use case 2 you must have available the server's CA certificate
+* For use case 3 you must have available the client's private key and certificate
+* For use case 4 you must have available all data required by use cases 2 and 3
 
 ## SSLParams Examples
 
+### Use Case 1
+
+    ssl_params = nil
+
 ### Use Case 2
+
+    servers_CA_cert = "/some/location/TestCA.crt"
+    ssl_params = Stomp::SSLParams.new(:ts_files => servers_CA_cert)
+
+### Use Case 3
 
     client_cert_file = "/some/location/Client.crt"
     client_key_file = "/private/data/Client.key"
     ssl_params = Stomp::SSLParams.new(:cert_file => client_cert_file,
         :key_file => client_key_file)
-
-### Use Case 3
-
-    servers_CA_cert = "/some/location/TestCA.crt"
-    ssl_params = Stomp::SSLParams.new(:ts_file => servers_CA_cert)
-
 
 ### Use Case 4
 
@@ -60,22 +65,23 @@ You are encouraged to review the code in _connection.rb_ in order to understand 
 
 When using :ssl => Stomp::SSLParams.new(...), the gem by default will use the ciphers list specified in Stomp::DEFAULT_CIPHERS.  Testing experience shows that this works well across a variety of Ruby releases.
 
-If a different ciphers list is required, there are two choices:
+If a different ciphers list is required, there are two additional choices:
 
 1. A custom ciphers list supplied by the client.
 2. The Ruby verions's default ciphers list
 
 ## Custom Ciphers List
 
-Create a lost of ciphers in the format required by OpenSSL.  See the OpenSSL documentation for the required format.  See Stomp::DEFAULT_CIPHERS for an example.  Then code:
+Create a list of ciphers in the format required by OpenSSL.  See the OpenSSL documentation for the required format.  See Stomp::DEFAULT_CIPHERS for an example.  Then code:
 
 ```ruby
+custom_list = ...
 ssl_params = Stomp::SSLParams.new(:ciphers => custom_list, ...)
 ```
 
 ## Ruby's Default Ciphers List
 
-Create an SSLParams instance using:
+To use Ruby's default ciphers list, create an SSLParams instance using:
 
 ```ruby
 ssl_params = Stomp::SSLParams.new(:use_ruby_ciphers => true, ...)
