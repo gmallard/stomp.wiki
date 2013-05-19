@@ -36,7 +36,7 @@ Use this in configuration:
     <transportConnector name="stomp+ssl" 
         uri="stomp+ssl://0.0.0.0:61612?trace=true&amp;needClientAuth=true"/>
 
-With this configuration, the client _must_ use only Use Case 2 or 4 when connecting.  Attempts to use Use Case 1 or 3 _should_ fail.
+With this configuration, the client _must_ use only Use Case 3 or 4 when connecting.  Attempts to use Use Case 1 or 2 _should_ fail.
 
 ## Restart AMQ
 
