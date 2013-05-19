@@ -69,7 +69,6 @@ Note: This is likely a very typical and often implemented use case.
 * The client is configured to put its certificate on the wire
 * During handshake the server puts its certificate on the wire
 * During handshake the client receives the server's certificate and _authenticates_ it
-* During handshake the client puts its certificate on the wire
 * During handshake the server receives the client's certificate and _authenticates_ it
 
 ## Important Restrictions
