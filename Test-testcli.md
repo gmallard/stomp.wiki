@@ -6,4 +6,4 @@ Change the path names for the client certificate and the Test CA certificate as 
 
 When AMQ is configured _without_ <b>needClientAuth=true</b> all four ssl samples should run.
 
-When AMQ is configured _with_ <b>needClientAuth=true</b> samples 2 and 4 only should run.
+When AMQ is configured _with_ <b>needClientAuth=true</b> samples 3 and 4 only should run.
